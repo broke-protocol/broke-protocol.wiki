@@ -34,8 +34,11 @@ Climb to the top of the criminal underworld, or live your life as a paramedic, f
    <tr>
     <td>Platforms</td>
     <td align="left">
-     • Windows<br>
-     • Linux (Server)
+     <ul>
+       <li>Windows</li>
+       <li>Android</li>
+       <li>Linux (Server)</li>
+      </ul>
     </td>
    </tr>
    <tr>
