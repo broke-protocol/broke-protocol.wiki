@@ -65,7 +65,7 @@
 * [Website](http://brokeprotocol.com/)
 * [Blog](http://brokeprotocol.com/blog)
 * [Steam Store](https://store.steampowered.com/app/696370/BROKE_PROTOCOL_Online_City_RPG/)
-* [Steam Community](https://steamcommunity.com/app/696370
+* [Steam Community](https://steamcommunity.com/app/696370)
 * [Discord](http://www.discord.gg/WpdNCDw)
 * [Reddit](https://www.reddit.com/r/brokeprotocol/)
 * [IndieDB](https://www.indiedb.com/games/broke-protocol)
