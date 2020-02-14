@@ -2,11 +2,7 @@
 
 # Welcome to the Broke Protocol Wiki!
 
-> Here you will find useful information and guides related to the game.<br>
->``` > To navigate, use the sidebar menu to the right.``` 
->
-> ---
-
+Here you will find useful information and guides related to the game. To navigate, use the sidebar menu to the right.
 
 ## What is Broke Protocol?
 Broke Protocol is like a low-poly GTA Online with a strong focus on roleplaying features. You define your own goals and identity in a persistent, interactive, and reactive online sandbox.
