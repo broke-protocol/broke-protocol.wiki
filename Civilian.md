@@ -1,0 +1,1 @@
+<p align="center">The default job title you are given when first joining a server or starting a new game in offline mode. You receive $1000 dollars the first time you spawn in the world.</p>
