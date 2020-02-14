@@ -1,1 +1,1 @@
-[Website](http://brokeprotocol.com/) | [Steam Store](https://goo.gl/f4K24a) | [Steam Forums](https://goo.gl/xQtn5R) |  [Reddit](https://goo.gl/4XaT9q) | [Discord](http://www.discord.gg/WpdNCDw)
+[Website](https://brokeprotocol.com/) | [Steam Store](https://store.steampowered.com/app/696370/BROKE_PROTOCOL_Online_City_RPG/) | [Steam Community](https://steamcommunity.com/app/696370) |  [Reddit](https://www.reddit.com/r/brokeprotocol/) | [Discord](http://www.discord.gg/WpdNCDw)
