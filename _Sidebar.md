@@ -1,7 +1,6 @@
 ## Wiki
 * [[Home]]
 * [[Changelog]]
-* [Wiki Revision History](https://github.com/DeathByKorea/BrokeProtocol/wiki/_history)
 ---
 
 **Game Info**
