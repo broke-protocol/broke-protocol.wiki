@@ -1,0 +1,57 @@
+# 1.3
+## Done:
+* New Unity UI Toolkit support for UI/HUD rendering and input handling
+* Many new events added for modding support
+* New CustomPacket event for pre-login UI handling
+* New WarSource example PVP plugin with custom skins/loadouts and login flow
+* API: [Target] attribute deprecated, Override new Events classes for custom handling
+* API: Should call 'Parent' (base) method inside all relevent events manually
+* All Managers and World classes are now Singletons with Instance accessors
+* Manager reference no longer passed to Manager events (use Singleton classes)
+* BPAPI changed to static class
+* GroupManager -> GroupHandler for consistency with other static classes
+* BrokeProtocol.API.Types namespace removed
+* Player Maintenance loop moved to GameSource
+* All crime, jail, and police handling moved to GameSource
+* Garage doors can now be used outside of Private Apartments for Parking Garages, etc.
+* Garage doors now check for key in inventory when parking like normal doors
+* Fixed TriggerBox/Sphere color initialization
+* Added gizmo icon to Triggers so they're always visible even with clear alpha
+* Fixed some World Builder cleanup leaks on exit
+* Dropping items sets the 'spawner' field on entities (for modding)
+* Added customData field to ConnectionData for pre-join modding
+* Added World Builder warning when other door reference is set incorrectly
+* Fixed NavMesh volume check to include all interiors
+* Fixed many modded (custom scaled) vehicles unable to park in garages
+* Multiple progress bars can be used simulataneosly (with IDs)
+* Removed GroupIndex.Gangster (just use 'Criminal' now)
+* Territory capturing and logic moved to GameSource
+* Login/Register Flow completely moved to GameSource for modding
+* New Territory Prefab (old maps should be updated with new territories)
+* Jail, RestrictedArea, ThrowableTarget, Repair, Rearm prefabs converted to normals Triggers
+* Fixed damage inflicted at hostage when firing at mounted player
+* Removed Missions for now
+* Fixed voice volume not being applied correctly
+* Removed ShScalable class (Every object can now be scaled in World Builder and API)
+* All object types have a Data field now (use in World Builder and in API)
+* Null strings are now handled by the network serializer as empty strings
+* Fixed MilkCarton and Bloodbag textures
+* Fixed SmashedCar mesh errors
+* Fixed potential reload clip count error (Thanks @2140)
+* Fixed Targeting recticle drawn in opposite direction too
+* Translucent materials now rendered even on mobile shaders
+* Fixed some Trigger/collider manipulation exploits/bugs
+* Environment color commands now accept byte values or hex color codes
+* Stop all entity coroutines immediately on destruction (prevent some race conditions)
+
+## Todo:
+* update function menus with IDs, stacking, better cursor support, and color options handled
+* re-add inventory option example gamesource
+* try navmesh links for AI door navigation
+* don't despawn AI chasing someone and remove suprise mfer spawning
+* More UITK packets for different element types
+* Send Change and Click events as packets
+* docs are showing showing 'packages' instead of namespaces (fix/revert the java/c# setting)
+* WarSource AI and logic
+* Update UI toolkit docs and remove CEF references
+* Update unity to latest
