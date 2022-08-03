@@ -1,6 +1,5 @@
 ## Wiki
 * [[Home]]
-* [[Changelog]]
 * [[To Do List]]
 ---
 
