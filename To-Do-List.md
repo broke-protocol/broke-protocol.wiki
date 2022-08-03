@@ -28,7 +28,7 @@
 * Territory capturing and logic moved to GameSource
 * Login/Register Flow completely moved to GameSource for modding
 * New Territory Prefab (old maps should be updated with new territories)
-* Jail, RestrictedArea, ThrowableTarget, Repair, Rearm prefabs converted to normals Triggers
+* Jail, RestrictedArea, ThrowableTarget, Repair, Rearm prefabs converted to normal Triggers
 * Fixed damage inflicted at hostage when firing at mounted player
 * Removed Missions for now
 * Fixed voice volume not being applied correctly
@@ -43,15 +43,18 @@
 * Fixed some Trigger/collider manipulation exploits/bugs
 * Environment color commands now accept byte values or hex color codes
 * Stop all entity coroutines immediately on destruction (prevent some race conditions)
+* Multiple TextPanel stacking supported with IDs, better cursor support, and color parsing
 
 ## Todo:
-* update function menus with IDs, stacking, better cursor support, and color options handled
-* re-add inventory option example gamesource
+* test inventory/shop changes and button action
+* check text panel stacking weirdness (timing with rebuildlayout)
 * try navmesh links for AI door navigation
 * don't despawn AI chasing someone and remove suprise mfer spawning
 * More UITK packets for different element types
 * Send Change and Click events as packets
 * docs are showing showing 'packages' instead of namespaces (fix/revert the java/c# setting)
 * WarSource AI and logic
+* fix recoil when holding down after empty clip
+* delay tracer circle rendering and maybe add sound
 * Update UI toolkit docs and remove CEF references
 * Update unity to latest
