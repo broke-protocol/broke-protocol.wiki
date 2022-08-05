@@ -5,7 +5,7 @@
 * New CustomPacket event for pre-login UI handling
 * New WarSource example PVP plugin with custom skins/loadouts and login flow
 * API: [Target] attribute deprecated, Override new Events classes for custom handling
-* API: Should call 'Parent' (base) method inside all relevent events manually
+* API: Should call 'Parent' (base) method inside all relevant events manually
 * All Managers and World classes are now Singletons with Instance accessors
 * Manager reference no longer passed to Manager events (use Singleton classes)
 * BPAPI changed to static class
@@ -23,7 +23,7 @@
 * Added World Builder warning when other door reference is set incorrectly
 * Fixed NavMesh volume check to include all interiors
 * Fixed many modded (custom scaled) vehicles unable to park in garages
-* Multiple progress bars can be used simulataneosly (with IDs)
+* Multiple progress bars can be used simultaneously (with IDs)
 * Removed GroupIndex.Gangster (just use 'Criminal' now)
 * Territory capturing and logic moved to GameSource
 * Login/Register Flow completely moved to GameSource for modding
@@ -38,16 +38,20 @@
 * Fixed MilkCarton and Bloodbag textures
 * Fixed SmashedCar mesh errors
 * Fixed potential reload clip count error (Thanks @2140)
-* Fixed Targeting recticle drawn in opposite direction too
+* Fixed Targeting reticle drawn in opposite direction too
 * Translucent materials now rendered even on mobile shaders
 * Fixed some Trigger/collider manipulation exploits/bugs
 * Environment color commands now accept byte values or hex color codes
 * Stop all entity coroutines immediately on destruction (prevent some race conditions)
 * Multiple TextPanel stacking supported with IDs, better cursor support, and color parsing
+* Multiple Menu stacking supported in a similar way with IDs
+* API: Must manually call SvDestroyMenu(id) (except when showing a new menu with the same ID)
+* Added Toggle Cursor binding in Controls (only necessary for Text Panels now)
 
 ## Todo:
+* add maxspeed (acceleration?) packet and sync on initialization
+* fix mob meshes in blender, wtf
 * test inventory/shop changes and button action
-* check text panel stacking weirdness (timing with rebuildlayout)
 * try navmesh links for AI door navigation
 * don't despawn AI chasing someone and remove suprise mfer spawning
 * More UITK packets for different element types
