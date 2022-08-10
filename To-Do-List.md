@@ -47,13 +47,15 @@
 * Multiple Menu stacking supported in a similar way with IDs
 * API: Must manually call SvDestroyMenu(id) (except when showing a new menu with the same ID)
 * Added Toggle Cursor binding in Controls (only necessary for Text Panels now)
+* Human/Mob meshes updated for better Blender compatibility
+* Data string field restored after entity respawns (Thanks @Oliver)
+* AI navigation improvements and new API fields related to pathfinding
+* AI can now navigate through doors
+* More aggressive AI gangwar behavior
 
 ## Todo:
 * add maxspeed (acceleration?) packet and sync on initialization
-* fix mob meshes in blender, wtf
 * test inventory/shop changes and button action
-* try navmesh links for AI door navigation
-* don't despawn AI chasing someone and remove suprise mfer spawning
 * More UITK packets for different element types
 * Send Change and Click events as packets
 * docs are showing showing 'packages' instead of namespaces (fix/revert the java/c# setting)
