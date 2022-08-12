@@ -48,19 +48,20 @@
 * API: Must manually call SvDestroyMenu(id) (except when showing a new menu with the same ID)
 * Added Toggle Cursor binding in Controls (only necessary for Text Panels now)
 * Human/Mob meshes updated for better Blender compatibility
-* Data string field restored after entity respawns (Thanks @Oliver)
+* Data string field restored after entity respawns (Thanks @Olivrrr)
 * AI navigation improvements and new API fields related to pathfinding
 * AI can now navigate through doors
-* More aggressive AI gangwar behavior
+* More aggressive AI gang war behavior
+* Random spawning logic moved to GameSource
+* Tracer audio effect added and delay sprite rendering
+* Added SetMaxSpeed() to ShMovable class (for modding)
 
 ## Todo:
-* add maxspeed (acceleration?) packet and sync on initialization
-* test inventory/shop changes and button action
+* test inventory/shop changes and button action (drug test action on police)
 * More UITK packets for different element types
 * Send Change and Click events as packets
 * docs are showing showing 'packages' instead of namespaces (fix/revert the java/c# setting)
 * WarSource AI and logic
 * fix recoil when holding down after empty clip
-* delay tracer circle rendering and maybe add sound
 * Update UI toolkit docs and remove CEF references
 * Update unity to latest
