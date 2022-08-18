@@ -55,13 +55,18 @@
 * Random spawning logic moved to GameSource
 * Tracer audio effect added and delay sprite rendering
 * Added SetMaxSpeed() to ShMovable class (for modding)
+* Default groups.json modified to give Offline players (Host) all commands
+* AI States moved to GameSource for full modding support (additive or override)
+* Added Microphone input selection and Test button to Settings
+* Moved Language setting to Main Menu with flags replacing Text
 
 ## Todo:
-* test inventory/shop changes and button action (drug test action on police)
+* WarSource AI and logic
+* test inventory/shop changes and all entity button actions
 * More UITK packets for different element types
 * Send Change and Click events as packets
-* docs are showing showing 'packages' instead of namespaces (fix/revert the java/c# setting)
-* WarSource AI and logic
 * fix recoil when holding down after empty clip
+* docs are showing showing 'packages' instead of namespaces (fix/revert the java/c# setting)
 * Update UI toolkit docs and remove CEF references
 * Update unity to latest
+* Test mic selection on Android
