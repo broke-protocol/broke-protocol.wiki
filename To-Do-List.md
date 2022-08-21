@@ -59,6 +59,13 @@
 * AI States moved to GameSource for full modding support (additive or override)
 * Added Microphone input selection and Test button to Settings
 * Moved Language setting to Main Menu with flags replacing Text
+* Added ExecutionMode.Additive (similar to Override except overridden events are still executed)
+* Removed ExecutionMode.Final (easy to abuse/misuse)
+* All events can now return a boolean to stop execution other functions on that same event chain
+* AI will select best Attachments in SetBestWeapon/Equipable
+* World Builder Focusing will update interior to match focused object
+* World Builder File Dialog Save/Load button changes appearance based on filepath
+* Include MSVC Runtime with game (fix voice chat issues)
 
 ## Todo:
 * WarSource AI and logic
