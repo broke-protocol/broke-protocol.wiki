@@ -59,6 +59,7 @@
 * AI States moved to GameSource for full modding support (additive or override)
 * Added Microphone input selection and Test button to Settings
 * Moved Language setting to Main Menu with flags replacing Text
+* Language setting shared on playerlist to aid communication/RP
 * Added ExecutionMode.Additive (similar to Override except overridden events are still executed)
 * Removed ExecutionMode.Final (easy to abuse/misuse)
 * All events can now return a boolean to stop execution other functions on that same event chain
@@ -66,6 +67,13 @@
 * World Builder Focusing will update interior to match focused object
 * World Builder File Dialog Save/Load button changes appearance based on filepath
 * Include MSVC Runtime with game (fix voice chat issues)
+* Territories can be named on the map now
+* Rebalanced all audio levels
+* AI will block and zoom with weapons again
+* More robust entity initialization for better modability
+* Connection related data like deviceID and passwordHash moved to svPlayer.connectData
+* Networking and memory optimizations
+* Always clear injuries and restore stats on calling Spawn
 
 ## Todo:
 * WarSource AI and logic
