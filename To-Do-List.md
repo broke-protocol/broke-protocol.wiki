@@ -11,6 +11,7 @@
 * Fixed some World Builder cleanup leaks on exit
 * Added World Builder warning when other door reference is set incorrectly
 * Fixed NavMesh volume check to include all interiors
+* Adjusted player physics for improved mantling
 * All apartments are loaded/precached for AI navigation / performance
 * AI navigation improvements and new API methods related to pathfinding
 * AI can now navigate through doors
