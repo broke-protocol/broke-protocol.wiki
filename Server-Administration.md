@@ -13,10 +13,6 @@ whitelist.txt
 ====
 ![](https://i.imgur.com/eluTinu.png)
 
-admin_list.txt
+groups.json
 ====
-![](https://i.imgur.com/bnDwz2X.png)
-
-ban_list.txt
-====
-![](https://i.imgur.com/HtduFX1.png)
+![](https://i.imgur.com/laCxaRC.png)
