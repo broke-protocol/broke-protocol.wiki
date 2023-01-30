@@ -1,12 +1,11 @@
 If any one of these statuses other than health reach 0, you will start taking 1 damage slowly over time. If more than one status is 0, the damage is stacked to how many statuses are 0.
 
-[[https://i.imgur.com/riUvl6k.png]]
+[[https://i.imgur.com/4dInLy4.png]]
 
 | Red | Red indicates Health bar, Maximum health is 100. |
 | Orange | Orange indicates Hunger. |
 | Blue | Blue indicates Thirst. |
 | Yellow | Yellow indicates Energy bar. |
-| Purple | Purple indicates Drug addiction. | 
 
 
 *Respective Replenishers*
@@ -14,4 +13,3 @@ If any one of these statuses other than health reach 0, you will start taking 1 
 | Hunger |Food from the Cafe or Burger Place.|
 | Thirst | Water or drinks (Energy and coffee drinks will lower the bar.) |
 | Energy | Take Drugs or drink Coffee and Energy Drinks. | 
-| Drug Addiction | Take Drugs or Coffee. |
