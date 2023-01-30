@@ -1,6 +1,6 @@
 # Whole preview of Inventory
 
-![](https://i.imgur.com/7PxneDX.png)
+![](https://i.imgur.com/hyqN1YA.png)
 
 # Weight Limit
 ![](https://imgur.com/5ivHe8Y.png)
@@ -14,7 +14,7 @@ The Armor value can be increased by equipping SWAT or Military armor. (SWAT From
 
 # Items
 
-![](https://i.imgur.com/lGsULum.png)
+![](https://i.imgur.com/moDsqPa.png)
 
 The Items you have with you right now.
 
