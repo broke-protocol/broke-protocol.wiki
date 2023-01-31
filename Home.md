@@ -52,3 +52,4 @@ Climb to the top of the criminal underworld, or live your life as a paramedic, f
 * TheReaperG - Various contributions.
 * LightVelox - Various contributions.
 * DBK - Various contributions - Originally wrote the [how to host server guide.](http://broke-protocol.wikia.com/wiki/Hosting_a_Server?oldid=113)
+* TheUnishark - Various contributions 
