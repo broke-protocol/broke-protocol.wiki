@@ -7,14 +7,14 @@
 | Auto Theft | Lockpicking a locked vehicle. |
 | Robbery | Stealing something from a shop, a person, or a bomb. |
 | Assault | Assaulting someone without the use of a deadly weapon. |
-| Theft | Stealing from an interior |
+| Theft | Stealing from an interior. |
 | Prison Break  | Escaping prison. |
 | Armed Assault | Assaulting someone with the use of a deadly weapon. |
-| Bombing | Blowing up either the bank vault door or the prison wall with a bomb |
+| Bombing | Blowing up either the bank vault door or the prison wall with a bomb. |
 | Murder | Killing someone with a car, gun, or melee weapon. |
 | No License | Driving any vehicle, boat, or helicopter without a license. |
 | Trespassing | Entering a restricted zone. |
 | Animal Cruelty | Injuring a mob. |
 | Animal Killing | Killing a mob. |
-| False Arrest | Arresting a cop or Specop that has no crimes |
+| False Arrest | Arresting a cop or Specop that has no crimes. |
 
